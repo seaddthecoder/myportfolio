@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap">
 <style>
-:root{--bg:#000000;--text:#fff;--soft:#c9c9c9;--link:#ffc22e;color-scheme:dark}
+:root{--bg:#000000;--text:#fff;--soft:#c9c9c9;--link:#fff;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 Overpass,"Helvetica Neue",Arial,sans-serif}
 header,main,footer{max-width:42rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
@@ -49,6 +49,11 @@ a:hover{background:var(--link);color:#000;text-decoration-color:transparent}
 .apply:hover{transform:translateY(-2px)}
 .apply:active{transform:translateY(1px)}
 @media (prefers-reduced-motion:reduce){a{transition:none}.apply:hover,.apply:active{transform:none}}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:#000}
+::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radius:8px}
+::-webkit-scrollbar-thumb:hover{background:#c9c9c9}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-color:#fff #000}}
 </style>
 </head>
 <body>
@@ -87,6 +92,7 @@ a:hover{background:var(--link);color:#000;text-decoration-color:transparent}
     <p>FlightVector is a flight simulator on Roblox. They paid me to build their whole website, which has a news section, photo gallery, gameplay video, FAQ and a team login for posting updates, using HTML, CSS, JavaScript and Firebase.</p>
     <a class="apply" href="https://flightvectorfs.netlify.app/" target="_blank" rel="noopener">Visit the website</a>
     <p><a href="https://www.roblox.com/communities/34591983/FLIGHTVECTOR#!/about" target="_blank" rel="noopener">FlightVector Roblox group</a></p>
+    <p><a href="https://drive.google.com/drive/folders/1t_YClhv3LGANsuo3Bij1U0SnS3T990zY?usp=drive_link" target="_blank" rel="noopener">Watch me code a website</a></p>
   </div>
 </section>
 <section class="row" aria-labelledby="lang">
